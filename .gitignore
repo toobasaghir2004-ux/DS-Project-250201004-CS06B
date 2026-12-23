@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.out
+*.class
+__pycache__/
+.vscode/
+.idea/
+data/
